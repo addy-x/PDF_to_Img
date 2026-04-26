@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Configuration
+config/
+
+# Project-specific
+temp/
+dist/
+build/
+*.spec
+
+# PDF to Image results (Optional: prevents accidental commits of converted images)
+*.jpg
+*.png
+*.gif
+*.bmp
